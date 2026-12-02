@@ -9,10 +9,10 @@ Zhejiang University · INSAIT, Sofia University · Hunan University
 A BasicSR-based framework for computational aberration correction. It provides **9 training configurations** and **25-group test configurations for 10 methods**.
 
 - [Dataset](https://huggingface.co/datasets/Residual/UniCAC)
-- [Pretrained weights — upload pending](https://huggingface.co/Residual/UniCAC)
+- [Pretrained weights](https://huggingface.co/Residual/UniCAC)
 - [Installation](#installation) · [Data-and-weight preparation](#data-and-weight-preparation) · [Training](#training) · [Inference](#inference)
 
-The dataset has been released. Ten restoration checkpoints and two FeMaSR training priors are prepared for a separate Hugging Face upload; they are not included in this GitHub repository.
+The dataset, ten restoration checkpoints, and two FeMaSR training priors are available on Hugging Face.
 
 ## Installation
 
@@ -64,7 +64,13 @@ Image pairs follow each dataset's filename rules. PART and PI2RNet training requ
 
 ### Pretrained models
 
-Weights will be available at **[Residual/UniCAC](https://huggingface.co/Residual/UniCAC)** after the separate upload. Download the method folder, then set `path.pretrain_network_g` in its test YAML. For example:
+Download the weights from **[Residual/UniCAC](https://huggingface.co/Residual/UniCAC)**. From the repository root, run:
+
+```bash
+python -c "from huggingface_hub import snapshot_download; snapshot_download(repo_id='Residual/UniCAC', local_dir='../huggingface')"
+```
+
+This matches the checkpoint paths in the released test YAMLs. To download only one method, add `allow_patterns='dfunet/*'` to `snapshot_download`. If you use another location, set `path.pretrain_network_g` in its test YAML. For example:
 
 ```yaml
 path:
