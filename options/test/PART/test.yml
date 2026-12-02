@@ -1,5 +1,5 @@
 # Source: options/test/BenchCAC/PART/test_bench_part.yml
-name: BenchCAC-PART_test_5level_250k
+name: BenchCAC-PART_test_5level
 model_type: PART_Model
 scale: 1
 num_gpu: 1  # set num_gpu: 0 for cpu mode

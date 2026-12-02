@@ -1,5 +1,5 @@
 # Source: options/test/BenchCAC/SwinIR/test_new.yml
-name: BenchCAC-SwinIR_test_5level_new_290k
+name: BenchCAC-SwinIR_test_5level_new
 model_type: ImageRestorationModel
 scale: 1
 num_gpu: 1  # set num_gpu: 0 for cpu mode
